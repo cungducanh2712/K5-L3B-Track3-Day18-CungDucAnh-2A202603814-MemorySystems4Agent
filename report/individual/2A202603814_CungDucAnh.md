@@ -4,7 +4,7 @@
 
 - **Họ và tên:** Cung Đức Anh
 - **MSSV:** `2A202603814`
-- **Repo:** `https://github.com/cungducanh2712/K5-L3B-Track3-Day18-CungDucAnh-2A202603814-MemorySystems4Agent` (commit nền trước khi hoàn thiện: `fab9df1`; cập nhật theo commit nộp bài sau khi push)
+- **Repo:** `https://github.com/cungducanh2712/K5-L3B-Track3-Day18-CungDucAnh-2A202603814-MemorySystems4Agent` (commit nền trước khi hoàn thiện: `64c4c64`; cập nhật theo commit nộp bài sau khi push)
 - **Môi trường thực tế:** Python `3.11.9`, Windows (PowerShell), môi trường ảo `.venv`
 - **Lệnh cài đặt và chạy kiểm chứng:**
 
